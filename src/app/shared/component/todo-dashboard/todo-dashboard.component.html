@@ -1,0 +1,20 @@
+ 
+<h2 class="text-center fw-bold bg-danger text-white p-3"> TODO CRUD 3 </h2>
+    <div class="row">
+    <div class="col-md-6">
+        <app-todo-form
+        [getEdittodo]="getEdittodo"
+        (emitnewobj)="onAddtodo($event)"
+         (emitupdatedObj)="UpdateTodo($event)">
+            
+        </app-todo-form>
+    </div>
+    <div class="col-md-6">
+        <app-todo-list
+         (emiteditObj)="getEditobj($event)"
+        [gettodoArr]="todoArr"
+        (emitremoveid)="onRemovetodo($event)">
+            
+        </app-todo-list>
+    </div>
+</div>
